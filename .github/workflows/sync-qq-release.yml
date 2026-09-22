@@ -26,7 +26,10 @@ concurrency:
 
 jobs:
   sync:
-    runs-on: ubuntu-latest
+    # Set QQ_SYNC_RUNNER to a JSON label array (for example,
+    # ["self-hosted", "linux", "x64", "qq-sync"]) when Tencent blocks
+    # GitHub-hosted runner IP ranges. The default remains GitHub-hosted.
+    runs-on: ${{ fromJSON(vars.QQ_SYNC_RUNNER || '["ubuntu-latest"]') }}
     env:
       QQ_RELEASE_TARGETS: ${{ github.event.inputs.targets || 'windows-x64,windows-x86,windows-arm64,windows-classic,macos,linux-amd64-deb,linux-amd64-rpm,linux-amd64-appimage,linux-arm64-deb,linux-arm64-rpm,linux-arm64-appimage,linux-loongarch64-deb,linux-mips64el-deb' }}
       QQ_FORCE_RELEASE: ${{ github.event.inputs.force || 'false' }}
