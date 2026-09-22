@@ -65,3 +65,5 @@ sha256sum -c SHA256SUMS.txt
 - [Codex 中文网](https://codex-zh.com/)：Codex 中文社区与使用指南。
 - [Codex 在线生图、生视频](https://app.codex-zh.com/)：在线生成图片和视频。
 - [AICoding](https://chongplus.plus/)：AI 编程与开发实践平台。
+
+- [科学上网工具还不错](https://tinyurl.com/network-saku)
